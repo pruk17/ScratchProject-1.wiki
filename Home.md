@@ -1,1 +1,1 @@
-Welcome to the ScratchProject-1 wiki!
+ร้อยแรงใจขึ้นดอยสุเทพ Wiki
